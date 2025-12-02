@@ -1,0 +1,445 @@
+⭐ ULTIMATE GENIUS
+
+A Personalized DSA Coach, Tracker, Quiz Master & Learning Companion
+
+(I’ll also give you alternative name suggestions at the end.)
+
+This write-up is suitable for:
+• team onboarding
+• portfolio
+• product document
+• investor/mentor review
+• design & development alignment
+
+It contains:
+✔ Full project description
+✔ Value proposition
+✔ Complete feature explanation
+✔ Full list of every page
+✔ Full list of every option/settings/action
+✔ Organized in clean product-specification structure
+
+🚀 PROJECT DESCRIPTION — “Ultimate Genius”
+
+Ultimate Genius is a personalized DSA (Data Structures & Algorithms) learning companion designed to help students, job seekers, and developers stay consistent, structured, and motivated throughout their DSA journey.
+
+Most learners struggle with:
+• inconsistent practice
+• not knowing what to study next
+• forgetting concepts
+• poor tracking of progress
+• lack of personalized guidance
+• distractions (Instagram, YouTube, etc.)
+• difficulty evaluating strengths/weakness
+
+Ultimate Genius fixes all of this.
+
+It offers a personalized roadmap, a daily task engine, micro-quizzes, recap cards, and a powerful reflection-based LeetCode tracker that helps learners understand how they solve, not just what they solved.
+
+Ultimate Genius becomes the AI-powered mentor, habit builder, quiz master, recap coach, and analytics engine that makes DSA learning fast, enjoyable, and consistent.
+
+The app works on Web + Mobile, synced through cloud, and adaptively learns from the user’s behavior to provide better recommendations every day.
+
+🎯 CORE VALUE PROPOSITION
+
+Ultimate Genius offers:
+
+1. A Personalized Daily DSA Plan
+
+Wake up every day to 3–5 micro tasks tailored to your confidence, weak areas, goal, and schedule.
+
+2. Smart Recap Cards
+
+Swipeable bite-sized explanation cards that ensure concept clarity in minutes.
+
+3. Adaptive Quiz Master
+
+Topic-wise, difficulty-based, or mixed quizzes that adjust to your performance.
+
+4. Manual LeetCode Reflection Tracker (Power Feature)
+
+After solving a problem, you add:
+
+approach used
+
+time taken
+
+difficulty felt
+
+confidence level
+
+notes
+This gives you personalized analytics that no other tool offers.
+
+5. AI-Powered Recommendations (MVP-lite)
+
+AI suggests:
+
+what to study next
+
+which topics you struggle with
+
+revision cycles
+
+best matching questions for your level
+
+6. Anti-Distraction Learning Feed
+
+Scroll through concept cards, micro drills, challenges — not reels.
+
+📚 COMPLETE LIST OF PAGES & SECTIONS
+
+Below is the full sitemap.
+
+A. AUTH & ENTRY
+
+Landing Page
+
+Sign Up
+
+Sign In
+
+Forgot Password
+
+Email Verification
+
+Session Expired
+
+B. ONBOARDING FLOW
+
+Welcome screen
+
+Select goal
+
+Select skill level
+
+Select daily time commitment
+
+Select preferred study window
+
+Select DSA topics
+
+Add LeetCode handle (optional)
+
+Final summary
+
+Mini tutorial overlay
+
+C. MAIN APP NAVIGATION (WEB + MOBILE)
+
+Tabs:
+
+Dashboard (Home)
+
+Today’s Tasks
+
+Learn (Recap Cards)
+
+Quiz
+
+Track (LeetCode tracker)
+
+Profile
+
+Global:
+
+Notifications
+
+Quick Add Floating Button
+
+🌟 FULL DESCRIPTION OF EACH PAGE & ALL OPTIONS
+1. Dashboard (Home)
+
+Displays:
+
+Greeting
+
+Daily streak counter
+
+Weekly progress ring
+
+Today’s Tasks overview
+
+Weak area badges
+
+Next Quiz recommendation
+
+Motivation cards
+
+Share progress button
+
+Options/Actions:
+
+Start/Resume Task
+
+View Insights
+
+Refresh recommendations
+
+Add manual submission
+
+Open feed
+
+View streak details
+
+2. Today’s Tasks Page
+
+Displays:
+
+3–5 curated tasks
+
+Task types: recap, quiz, problem attempt
+
+Status: Not Started, In Progress, Completed
+
+Options:
+
+Start Task
+
+Skip task
+
+Reschedule task
+
+Mark Complete
+
+See task details
+
+Switch day (Today/Yesterday/Tomorrow)
+
+3. Task Detail Page
+
+Three types:
+
+A. Recap Task
+
+Concept explanation
+
+Examples
+
+Snippet
+
+Visualization
+
+Options:
+
+Mark Done
+
+Add notes
+
+Add to favorites
+
+B. Micro Problem Task
+
+Problem description
+
+Constraints
+
+Hints
+
+Link to official coding platform
+
+Timer
+
+Options:
+
+Start Timer
+
+Mark Done
+
+Add Reflection (Approach, Time, Confidence)
+
+C. Mini Quiz Task
+
+MCQ questions
+
+Instant feedback
+
+Options:
+
+Next question
+
+Finish quiz
+
+Retry
+
+4. Learn (Recap Cards)
+
+Displays:
+
+List of topics
+
+Swipeable card deck
+
+Options:
+
+Bookmark card
+
+Mark understood
+
+Add topic to Today’s tasks
+
+See more examples
+
+Filter by topic/difficulty
+
+5. Quiz Master Section
+
+Displays:
+
+Choose Quiz Mode
+• Topic-wise
+• Mixed
+• Timed
+• Daily challenge
+
+Quiz Session:
+
+MCQs
+
+Timer
+
+Explanation
+
+Progress bar
+
+Completion Screen Options:
+
+Share result
+
+Retry quiz
+
+Suggested next topics
+
+6. Track (LeetCode Reflection Tracker)
+
+Displays:
+
+List of all submissions
+
+Difficulty filters
+
+Approach tags
+
+Confidence indicators
+
+Add Submission Form Fields:
+
+Title
+
+Problem link
+
+Platform
+
+Difficulty
+
+Time taken
+
+Approach used
+
+Confidence
+
+Notes
+
+Weak-topic toggle
+
+Submission Detail Page:
+
+Edit submission
+
+Delete
+
+Add more notes
+
+Add to Today
+
+7. Insights & Analytics
+
+Displays:
+
+Streak
+
+Heatmap calendar
+
+Weak topics by frequency
+
+Average time to solve
+
+Weekly summary
+
+Recommended next 7-day plan
+
+Options:
+
+Export as image
+
+Share analytics
+
+Reset weak-topic indicators
+
+8. Learning Feed (Anti-Distraction Mode)
+
+Feed card types:
+
+Concept insight
+
+Micro challenge
+
+Optimization tip
+
+Motivation
+
+Challenge of the day
+
+Options:
+
+Bookmark
+
+Add to Today
+
+Share
+
+9. Profile Page
+
+Displays:
+
+Avatar
+
+Name
+
+Bio
+
+LeetCode handle
+
+Stats summary
+
+Options:
+
+Edit profile
+
+Edit preferences
+
+Change daily time commitment
+
+Select topics again
+
+Edit study window
+
+10. Settings
+
+Options:
+
+Notifications on/off
+
+Set daily reminder time
+
+Theme (Light/Dark)
+
+Data Export
+
+Delete Account
+
+Connected Accounts
+
+About
+
+Help & Support
